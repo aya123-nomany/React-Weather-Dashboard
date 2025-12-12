@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/weather-dashboard/static/css/main.9fb37911.css",
-    "main.js": "/weather-dashboard/static/js/main.470186a5.js",
-    "index.html": "/weather-dashboard/index.html",
-    "main.9fb37911.css.map": "/weather-dashboard/static/css/main.9fb37911.css.map",
-    "main.470186a5.js.map": "/weather-dashboard/static/js/main.470186a5.js.map"
+    "main.css": "/React-Weather-Dashboard/static/css/main.9fb37911.css",
+    "main.js": "/React-Weather-Dashboard/static/js/main.470186a5.js",
+    "index.html": "/React-Weather-Dashboard/index.html",
+    "main.9fb37911.css.map": "/React-Weather-Dashboard/static/css/main.9fb37911.css.map",
+    "main.470186a5.js.map": "/React-Weather-Dashboard/static/js/main.470186a5.js.map"
   },
   "entrypoints": [
     "static/css/main.9fb37911.css",
